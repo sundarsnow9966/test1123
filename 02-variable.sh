@@ -1,6 +1,6 @@
 #!/bin/bash
-PERSON1=Ramesh
-PERSON2=Suresh
+PERSON1=Ram
+PERSON2=nani
 
 echo "${PERSON1} : hello ${PERSON2}, good morning "
 echo "${PERSON2} : hi ${PERSON1}, very good morning "
