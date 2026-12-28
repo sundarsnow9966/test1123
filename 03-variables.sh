@@ -1,4 +1,4 @@
 #!/bin/bash
 
 DATE=$(date)
-echo "Current date and time: $DATE"
+echo "Script executed at: $DATE"
